@@ -1,0 +1,7 @@
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe.config
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.pdb
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\obj\Debug\TimeTracker.csproj.AssemblyReference.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\obj\Debug\TimeTracker.csproj.CoreCompileInputs.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\obj\Debug\TimeTracker.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\obj\Debug\TimeTracker.pdb

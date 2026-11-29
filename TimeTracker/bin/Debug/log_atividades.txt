@@ -1,0 +1,62 @@
+
+===== Sessão iniciada em 29/11/2026 18:51:36 =====
+18:51:36 -> 18:51:41 | 00:00:05 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+18:51:41 -> 18:51:45 | 00:00:04 | Notepad | * fpep dlkg qjek mmys - Bloco de notas
+18:51:45 -> 18:51:46 | 00:00:01 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+
+===== RESUMO DE USO =====
+Início: 29/11/2026 18:51:36
+Fim:    29/11/2026 18:51:46
+Duração total: 00:00:10
+
+WindowsTerminal           00:00:06  (59,4%)
+Notepad                   00:00:04  (40,6%)
+
+
+===== Sessão iniciada em 29/11/2026 18:54:11 =====
+18:54:11 -> 18:54:18 | 00:00:07 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+18:54:18 -> 18:54:22 | 00:00:04 | devenv | TimeTracker (Em Execução) - Program.cs - Microsoft Visual Studio
+18:54:22 -> 18:54:28 | 00:00:06 | Adobe Premiere Pro | Adobe Premiere Pro 2022 - C:\Usuários\fdwes\OneDrive\Documentos\Adobe\Premiere Pro\22.0\Projeto_pong *
+18:54:28 -> 18:54:29 | 00:00:01 | devenv | TimeTracker (Em Execução) - Program.cs - Microsoft Visual Studio
+18:54:29 -> 18:54:31 | 00:00:02 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+18:54:31 -> 18:54:33 | 00:00:02 | SnippingTool | Barra de ferramentas de gravação
+18:54:33 -> 18:54:38 | 00:00:04 | explorer | (sem título)
+18:54:38 -> 18:54:40 | 00:00:02 | SnippingTool | Barra de ferramentas de gravação
+18:54:40 -> 18:54:41 | 00:00:01 | explorer | (sem título)
+18:54:41 -> 18:54:48 | 00:00:07 | opera | Caixa de entrada (751) - esquilogoyt@gmail.com - Gmail - Opera
+18:54:48 -> 18:54:49 | 00:00:01 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+
+===== RESUMO DE USO =====
+Início: 29/11/2026 18:54:11
+Fim:    29/11/2026 18:54:49
+Duração total: 00:00:37
+
+WindowsTerminal           00:00:10  (26,9%)
+opera                     00:00:07  (18,9%)
+Adobe Premiere Pro        00:00:06  (16,3%)
+devenv                    00:00:05  (13,6%)
+explorer                  00:00:05  (13,5%)
+SnippingTool              00:00:04  (10,8%)
+
+
+===== Sessão iniciada em 29/11/2026 18:56:06 =====
+18:56:06 -> 18:56:09 | 00:00:03 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+18:56:09 -> 18:57:09 | 00:00:59 | devenv | TimeTracker (Em Execução) - Program.cs - Microsoft Visual Studio
+18:57:09 -> 18:57:17 | 00:00:08 | Adobe Premiere Pro | Adobe Premiere Pro 2022 - C:\Usuários\fdwes\OneDrive\Documentos\Adobe\Premiere Pro\22.0\Projeto_pong *
+18:57:17 -> 18:57:18 | 00:00:01 | SnippingTool | Barra de ferramentas de gravação
+18:57:18 -> 18:57:27 | 00:00:09 | explorer | Program Manager
+18:57:27 -> 18:57:28 | 00:00:01 | SnippingTool | Barra de ferramentas de gravação
+18:57:28 -> 18:57:29 | 00:00:01 | explorer | (sem título)
+18:57:29 -> 18:57:33 | 00:00:04 | WindowsTerminal | C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\TimeTracker\TimeTracker\bin\Debug\TimeTracker.exe
+
+===== RESUMO DE USO =====
+Início: 29/11/2026 18:56:06
+Fim:    29/11/2026 18:57:33
+Duração total: 00:01:27
+
+devenv                    00:00:59  (68,6%)
+explorer                  00:00:10  (11,6%)
+Adobe Premiere Pro        00:00:08  (9,3%)
+WindowsTerminal           00:00:07  (8,1%)
+SnippingTool              00:00:02  (2,3%)
+
