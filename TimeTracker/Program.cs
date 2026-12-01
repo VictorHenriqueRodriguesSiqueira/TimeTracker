@@ -13,8 +13,8 @@ namespace TimeTracker
             var configEmail = new ConfiguracaoEmail(
                 host: "smtp.gmail.com",
                 porta: 587,
-                usuario: "esquilogoyt@gmail.com",
-                senha: "fpep dlkg qjek mmys");
+                usuario: "preencha com seu e-mail",
+                senha: "preencha com seu token");
 
             // ----- Criação dos objetos (cada um com sua responsabilidade) -----
             var monitor = new MonitorJanela();
